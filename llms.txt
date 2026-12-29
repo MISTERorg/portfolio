@@ -1,0 +1,15 @@
+# Elad Anedo Daudet Ikeorah
+
+> DevSecOps and AI automation engineer based in Valencia, Spain. Founder of MISVOR.
+
+## MISVOR
+- Started in February 2019 in Douala, Cameroon, under the name MisterComp Cameroon.
+- Later upgraded to MISVOR, at https://misvor.com, for global reach.
+- A business group across technology, construction and lifestyle.
+- Divisions: [Tech](https://tech.misvor.com/), [Build](https://build.misvor.com/en), [Style](https://style.misvor.com/)
+
+## Links
+- [Portfolio](https://misterorg.github.io/portfolio/)
+- [Founder page](https://misvor.com/founder)
+- [LinkedIn](https://linkedin.com/in/elad-daudet)
+- [GitHub](https://github.com/MISTERorg)

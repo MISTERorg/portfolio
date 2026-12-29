@@ -129,12 +129,12 @@ var CITIES = [
     key: 'douala',
     name:'Douala', country:'Cameroon', lat:4.05, lon:9.77,
     role:'Lead DevOps Consultant & Full Stack Dev',
-    company:'MisterComp · Rocket 234', icon:'🚀',
+    company:'MISVOR · Rocket 234', icon:'🚀',
     industry:'SaaS · DevOps · Full Stack', industryCol:'#b44dff',
     status:'Consulting · Feb 2021–Present',
     metrics:[{val:'99.9%',lbl:'Uptime SLA'},{val:'−20%',lbl:'Release Cycles'},{val:'99.99%',lbl:'Availability'}],
     impact:[
-      'Lead DevOps Consultant at MisterComp: defined technical strategy ensuring 99.9% operational continuity',
+      'Lead DevOps Consultant at MisterComp (now MISVOR): defined technical strategy ensuring 99.9% operational continuity',
       'Full Stack Developer at Rocket 234: delivered scalable solutions with 99.99% system availability',
       'Spearheaded CI/CD pipeline automation and DevOps transformation, reducing release cycles by 20%+'
     ],
@@ -165,7 +165,6 @@ var CITIES = [
    GLOBE INIT
 ═══════════════════════════════════════════════════ */
 function initGlobe() {
-  if (!hasWebGL()) return;
   /* ── Move city-overlay into #s2 so modal is anchored to the globe section ── */
   var s2el = document.getElementById('s2');
   var overlayEl = document.getElementById('city-overlay');
@@ -361,9 +360,8 @@ function initGlobe() {
   scene.add(arcGroup);
 
   /* ── stars ── */
-  var STAR_COUNT = (window.innerWidth <= 720 ? 500 : 1200);
-  var starPos = new Float32Array(STAR_COUNT * 3);
-  for (var si = 0; si < STAR_COUNT; si++) {
+  var starPos = new Float32Array(1200 * 3);
+  for (var si = 0; si < 1200; si++) {
     var sr = 5 + Math.random() * 10;
     var st = Math.random() * Math.PI * 2;
     var sp = Math.acos(2 * Math.random() - 1);

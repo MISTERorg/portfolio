@@ -14,7 +14,7 @@
 
 **DevSecOps Engineer · Agentic AI Automation Specialist · Digital Nomad**
 
-[![Live Demo](https://img.shields.io/badge/LIVE-DEMO-00f2ff?style=for-the-badge&logo=vercel&logoColor=black)](https://misterorg.github.io/portfolio/)
+[![Live Demo](https://img.shields.io/badge/LIVE-DEMO-00f2ff?style=for-the-badge&logo=vercel&logoColor=black)](https://eladdaudet.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Elad_Daudet-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/elad-daudet)
 [![GitHub](https://img.shields.io/badge/GitHub-MISTERorg-181717?style=for-the-badge&logo=github)](https://github.com/MISTERorg)
 [![GitLab](https://img.shields.io/badge/GitLab-mistercomp1-FC6D26?style=for-the-badge&logo=gitlab)](https://gitlab.com/mistercomp1)
@@ -259,7 +259,7 @@ Then open `http://localhost:8080` in any Chromium or Firefox browser.
 ## About the Author
 
 **Elad Anedo Daudet Ikeorah**
-DevSecOps Engineer · Agentic AI Automation Specialist · Cisco CyberOps Associate · Google AI Professional · Founder, MisterComp
+DevSecOps Engineer · Agentic AI Automation Specialist · Cisco CyberOps Associate · Google AI Professional · Founder, [MISVOR](https://misvor.com) (started February 2019 as MisterComp Cameroon)
 
 6+ years deploying secure infrastructure and automation systems across Cameroon, Germany, Japan, Czech Republic, India, Spain, and the United States. M.Sc. Computer Science (Distinction · 3.6/4.0 CGPA, 2× Merit Scholar). Fluent in English, French, Spanish, and Japanese.
 

@@ -18,7 +18,7 @@
   ═══════════════════════════════════════════ -->
   <url>
     <loc>https://misterorg.github.io/portfolio/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
 
@@ -37,7 +37,7 @@
     <image:image>
       <image:loc>https://misterorg.github.io/portfolio/og-preview.png</image:loc>
       <image:title>Elad Anedo Daudet Ikeorah — DevSecOps &amp; Agentic AI Automation Engineer</image:title>
-      <image:caption>Interactive 3D portfolio of Elad Anedo Daudet Ikeorah — DevSecOps Engineer and Agentic AI Automation Specialist. Founder of MisterComp Cameroon.</image:caption>
+      <image:caption>Interactive 3D portfolio of Elad Anedo Daudet Ikeorah — DevSecOps Engineer and Agentic AI Automation Specialist. Founder of MISVOR, formerly MisterComp Cameroon.</image:caption>
     </image:image>
 
     <!-- Professional headshot -->
@@ -54,8 +54,8 @@
        surface in results for name + "resume"/"CV" searches.
   ═══════════════════════════════════════════ -->
   <url>
-    <loc>https://misterorg.github.io/portfolio/ELAD_DAUDET_RESUME_en.pdf</loc>
-    <lastmod>2026-08-31</lastmod>
+    <loc>https://misterorg.github.io/portfolio/ELAD_DAUDET_RESUME.pdf</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
